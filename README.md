@@ -32,7 +32,7 @@ Object-Oriented Programming (OOP) • Data Structures • Networking • System 
 ### Project 3  
 
 <p align="center">
-  <a href="https://drive.google.com/file/d/1yCFZukKCL6AUPMKuLfrzBFaRyLrVHDXY/view?usp=drivesdk" target="_blank">
+  <a href="https://docs.google.com/document/d/1BzDn1yCg4Mo728_Qcx1BVv9ALXs9cHzR2dAEi9oqtOs/edit?tab=t.0" target="_blank">
     <img src="https://media.giphy.com/media/nbB1CV1fazlGo/giphy.gif" width="320" alt="Hunter × Hunter Project 3 GIF"/>
   </a>
 </p>
