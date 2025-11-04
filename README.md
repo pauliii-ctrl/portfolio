@@ -30,10 +30,11 @@ Object-Oriented Programming (OOP) • Data Structures • Networking • System 
 ## 💻 Featured Project
 
 ### Project 3  
-[🔗 View Project 3 on Google Drive](https://drive.google.com/file/d/1yCFZukKCL6AUPMKuLfrzBFaRyLrVHDXY/view?usp=drivesdk)
 
 <p align="center">
-  <img src="https://media.giphy.com/media/nbB1CV1fazlGo/giphy.gif" width="320" alt="Hunter × Hunter Project 3 GIF"/>
+  <a href="https://drive.google.com/file/d/1yCFZukKCL6AUPMKuLfrzBFaRyLrVHDXY/view?usp=drivesdk" target="_blank">
+    <img src="https://media.giphy.com/media/nbB1CV1fazlGo/giphy.gif" width="320" alt="Hunter × Hunter Project 3 GIF"/>
+  </a>
 </p>
 
 A project that showcases my growth as a developer — focusing on logical thinking, efficient design, and clean coding, much like how a Hunter hones their abilities through discipline and creativity.
